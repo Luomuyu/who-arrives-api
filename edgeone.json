@@ -1,0 +1,17 @@
+{
+  "headers": [
+    {
+      "source": "/api/v1/**",
+      "headers": [
+        { "key": "X-API-Version", "value": "v1" },
+        { "key": "X-Content-Type-Options", "value": "nosniff" }
+      ]
+    }
+  ],
+  "caches": [
+    {
+      "source": "/api/v1/**",
+      "cacheTtl": -1
+    }
+  ]
+}

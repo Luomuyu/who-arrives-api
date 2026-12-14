@@ -1,0 +1,16 @@
+{
+  "name": "who-arrives-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Who Arrives — 面向嵌入式硬件的双时区识别 API（腾讯云 EdgeOne Makers Edge Functions）",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "vendor:tzdata": "node tools/vendor-tzdata.mjs",
+    "verify:tzdata": "node tools/verify-tzdata.mjs"
+  }
+}
